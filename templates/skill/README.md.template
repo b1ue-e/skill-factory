@@ -1,0 +1,25 @@
+# {{title}}
+
+Skill name: `{{name}}`
+
+## Purpose
+
+{{description}}
+
+## When It Should Trigger
+
+Use this skill when the user's request or the project context matches the trigger described in `SKILL.md`.
+
+## Files
+
+- `SKILL.md`: agent-facing instructions.
+- `evals/evals.json`: starter prompts for future evaluation.
+
+## Validation
+
+From the repository root, run:
+
+```bash
+python scripts/validate_skill.py skills/{{name}}
+```
+

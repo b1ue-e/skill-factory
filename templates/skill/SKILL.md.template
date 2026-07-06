@@ -1,0 +1,43 @@
+---
+name: {{name}}
+description: {{description}}
+---
+
+# {{title}}
+
+This skill captures a reusable workflow, verification routine, or project convention.
+
+## When To Use
+
+Use this skill when:
+
+- The current task matches the trigger described in the skill description.
+- The agent needs to follow this reusable process instead of improvising from scratch.
+- The verification criteria below are relevant to deciding whether the task is complete.
+
+## Workflow
+
+1. Restate the specific task and identify which part of this skill applies.
+2. Gather the minimum project context needed to act safely.
+3. Follow the project conventions and existing patterns before introducing new structure.
+4. Perform the workflow steps that this skill is meant to preserve.
+5. Record any important assumptions in the final response.
+
+## Verification
+
+Before declaring the task complete:
+
+- Run the relevant checks for the project or artifact.
+- Confirm the behavior matches the user's request.
+- Confirm no unresolved placeholders remain.
+- Confirm no secrets or private one-off details were introduced.
+
+If verification fails, fix the issue and rerun the relevant checks.
+
+## Safety Boundaries
+
+- Do not perform destructive actions without explicit user approval.
+- Do not install, publish, deploy, or commit globally scoped changes unless the user explicitly requested that step.
+- Do not embed credentials, tokens, private customer data, or machine-specific secrets.
+- Do not turn one-off preferences into long-term rules unless the user confirmed that intent.
+
